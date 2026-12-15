@@ -10,7 +10,7 @@ namespace System.Runtime.CompilerServices
     /// <summary>
     /// Contains generic, low-level functionality for manipulating managed and unmanaged pointers.
     /// </summary>
-    public static class Unsafe
+    internal static class Unsafe
     {
         /// <summary>
         /// Reinterprets the given managed pointer as a new managed pointer to a value of type <typeparamref name="TTo"/>.

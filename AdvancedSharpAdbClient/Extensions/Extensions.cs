@@ -135,16 +135,6 @@ namespace AdvancedSharpAdbClient
 
 #if NETFRAMEWORK && !NET40_OR_GREATER
         /// <summary>
-        /// Releases all resources used by the current instance of the <see cref="Socket"/> class.
-        /// </summary>
-        /// <param name="socket">The <see cref="Socket"/> to release.</param>
-        public static void Dispose(this Socket socket)
-        {
-            socket.Close();
-            GC.SuppressFinalize(socket);
-        }
-
-        /// <summary>
         /// Releases all resources used by the current instance of the <see cref="WaitHandle"/> class.
         /// </summary>
         /// <param name="waitHandle">The <see cref="WaitHandle"/> to release.</param>

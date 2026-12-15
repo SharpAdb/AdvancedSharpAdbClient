@@ -3,10 +3,9 @@
 // Copyright (c) The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere. All rights reserved.
 // </copyright>
 
-using System;
 using System.ComponentModel;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System
 {
     /// <summary>
     /// Provides extension methods for the <see cref="Enum"/> class.

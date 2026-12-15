@@ -3,14 +3,13 @@
 // Copyright (c) The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere. All rights reserved.
 // </copyright>
 
-using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
 using System.Text;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System
 {
     /// <summary>
     /// Provides extension methods for the <see cref="string"/> class.

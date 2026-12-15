@@ -3,14 +3,12 @@
 // Copyright (c) The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere. All rights reserved.
 // </copyright>
 
-using System;
-using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System
 {
     /// <summary>
     /// Provides extension methods for the <see cref="Exception"/> class.

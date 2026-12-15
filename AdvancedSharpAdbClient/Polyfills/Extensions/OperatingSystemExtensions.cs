@@ -3,12 +3,11 @@
 // Copyright (c) The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere. All rights reserved.
 // </copyright>
 
-using System;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System
 {
     /// <summary>
     /// Provides extension methods for the <see cref="OperatingSystem"/> class.

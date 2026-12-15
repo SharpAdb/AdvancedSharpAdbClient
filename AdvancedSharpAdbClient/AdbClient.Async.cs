@@ -1056,7 +1056,7 @@ namespace AdvancedSharpAdbClient
             await InstallWriteAsync(device, baseAPK, nameof(baseAPK), session, OnMainSyncProgressChanged, cancellationToken).ConfigureAwait(false);
 
             int progressCount = 1;
-            Dictionary<string, double> status = new(splitAPKsCount);
+            Dictionary<string, double> status = [with(splitAPKsCount)];
             void OnSplitSyncProgressChanged(string? sender, double args)
             {
                 lock (status)
@@ -1099,7 +1099,7 @@ namespace AdvancedSharpAdbClient
 
             int progressCount = 0;
             int splitAPKsCount = splitAPKs.Count();
-            Dictionary<string, double> status = new(splitAPKsCount);
+            Dictionary<string, double> status = [with(splitAPKsCount)];
             void OnSyncProgressChanged(string? sender, double args)
             {
                 lock (status)

@@ -17,6 +17,12 @@ global using System.Runtime.Versioning;
 global using System.Numerics;
 #endif
 
+#if NET9_0_OR_GREATER
+global using Lock = System.Threading.Lock;
+#else
+global using Lock = object;
+#endif
+
 #if HAS_WINRT
 global using System.Runtime.InteropServices.WindowsRuntime;
 global using Windows.ApplicationModel;

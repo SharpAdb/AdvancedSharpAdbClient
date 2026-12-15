@@ -4,9 +4,8 @@
 // </copyright>
 
 using System.ComponentModel;
-using System.Text;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System.Text
 {
     /// <summary>
     /// Provides extension methods for the <see cref="StringBuilder"/> class.

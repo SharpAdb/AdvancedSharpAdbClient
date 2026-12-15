@@ -1,16 +1,12 @@
-﻿#if HAS_TASK
-// <copyright file="SocketExtensions.cs" company="The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere">
+﻿// <copyright file="SocketExtensions.cs" company="The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere">
 // Copyright (c) The Android Open Source Project, Ryan Conrad, Quamotion, yungd1plomat, wherewhere. All rights reserved.
 // </copyright>
 
-using System;
 using System.ComponentModel;
-using System.Net;
-using System.Net.Sockets;
 using System.Runtime.CompilerServices;
 using System.Threading;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System.Net.Sockets
 {
     /// <summary>
     /// Provides extension methods for the <see cref="Socket"/> class.
@@ -18,6 +14,7 @@ namespace AdvancedSharpAdbClient.Polyfills
     [EditorBrowsable(EditorBrowsableState.Never)]
     internal static class SocketExtensions
     {
+#if HAS_TASK
 #if !NET6_0_OR_GREATER
         /// <summary>
         /// Establishes a connection to a remote host.
@@ -192,6 +189,18 @@ namespace AdvancedSharpAdbClient.Polyfills
             return Task.Run(() => socket.Send(buffer, offset, size, socketFlags), cancellationToken);
 #endif
         }
+#endif
+
+#if NETFRAMEWORK && !NET40_OR_GREATER
+        /// <summary>
+        /// Releases all resources used by the current instance of the <see cref="Socket"/> class.
+        /// </summary>
+        /// <param name="socket">The <see cref="Socket"/> to release.</param>
+        public static void Dispose(this Socket socket)
+        {
+            socket.Close();
+            GC.SuppressFinalize(socket);
+        }
+#endif
     }
 }
-#endif

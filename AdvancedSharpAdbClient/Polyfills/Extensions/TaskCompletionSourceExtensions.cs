@@ -2,7 +2,7 @@
 global using TaskCompletionSource = System.Threading.Tasks.TaskCompletionSource<object?>;
 using System.Runtime.CompilerServices;
 
-namespace AdvancedSharpAdbClient.Polyfills
+namespace System.Threading.Tasks
 {
     /// <summary>
     /// Provides extension methods for the <see cref="TaskCompletionSource"/> class.

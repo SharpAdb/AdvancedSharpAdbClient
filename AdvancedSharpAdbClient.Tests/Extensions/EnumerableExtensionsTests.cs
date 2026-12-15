@@ -7,12 +7,12 @@ using Xunit;
 namespace AdvancedSharpAdbClient.Polyfills.Tests
 {
     /// <summary>
-    /// Tests the <see cref="EnumerableExtensions"/> class.
+    /// Tests the <see cref="System.Linq.EnumerableExtensions"/> class.
     /// </summary>
     public class EnumerableExtensionsTests
     {
         /// <summary>
-        /// Tests the <see cref="EnumerableExtensions.AddRange{TSource}(ICollection{TSource}, IEnumerable{TSource})"/> method.
+        /// Tests the <see cref="System.Linq.EnumerableExtensions.AddRange{TSource}(ICollection{TSource}, IEnumerable{TSource})"/> method.
         /// </summary>
         [Fact]
         public void AddRangeTest()
@@ -20,7 +20,7 @@ namespace AdvancedSharpAdbClient.Polyfills.Tests
             int[] numbs = [6, 7, 8, 9, 10];
 
             List<int> list = [1, 2, 3, 4, 5];
-            EnumerableExtensions.AddRange(list, numbs);
+            System.Linq.EnumerableExtensions.AddRange(list, numbs);
             Assert.Equal(10, list.Count);
             Assert.Equal([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], list);
 
